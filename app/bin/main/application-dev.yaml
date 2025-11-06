@@ -1,0 +1,9 @@
+database:
+  url: jdbc:postgresql://postgres:5432/postgres
+  user: postgres
+  password: docker
+database:
+  url: jdbc:postgresql://postgres:5432/postgres
+  user: postgres
+  password: docker
+

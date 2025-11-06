@@ -1,0 +1,18 @@
+# Gradle
+.gradle
+**/build
+**/.gradle
+
+# IDE
+.idea
+.vscode
+*.iml
+
+# OS
+.DS_Store
+
+# Git
+.git
+.gitignore
+
+
